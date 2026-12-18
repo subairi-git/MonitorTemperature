@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: smartiot-emqx-dashboard
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MQTT_HOST
+        value: broker.emqx.io
+      - key: MQTT_PORT
+        value: 1883
+      - key: MQTT_TEMP_TOPIC
+        value: IOT/Test1/temp
+      - key: MQTT_HUM_TOPIC
+        value: IOT/Test1/hum
+      - key: MQTT_LED_TOPIC
+        value: IOT/Test1/mqtt

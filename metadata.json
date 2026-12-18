@@ -1,0 +1,6 @@
+{
+  "name": "SmartIoT EMQX Monitor",
+  "description": "Real-time IoT monitoring and LED control dashboard connected to broker.emqx.io:1883 for temperature, humidity, and MQTT switch control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
